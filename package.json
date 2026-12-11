@@ -1,0 +1,27 @@
+{
+  "name": "@robjacobson/react-style-guide",
+  "version": "0.2.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    "./oxlint": {
+      "types": "./oxlint-config.d.mts",
+      "default": "./oxlint-config.mjs"
+    }
+  },
+  "scripts": {
+    "lint": "vp lint",
+    "test": "node --test tests/lint-policy.test.mjs"
+  },
+  "dependencies": {
+    "@cloudflare/oxlint-config": "0.2.0"
+  },
+  "devDependencies": {
+    "vite-plus": "1.10.0"
+  },
+  "peerDependencies": {
+    "vite-plus": "^1.10.0"
+  },
+  "packageManager": "bun@1.4.4"
+}
