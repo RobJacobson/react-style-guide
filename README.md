@@ -34,5 +34,3 @@ Run `bun install --frozen-lockfile`, `bun run lint`, and `bun run test` in this 
 ## Project instructions
 
 Projects adopt a tagged release by linking the applicable guides from their `AGENTS.md`. Local instructions may add domain rules, framework-required exceptions, and scoped migration notes.
-
-Projects should reference the [Ponytail skill](https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail/SKILL.md) separately in `AGENTS.md` for task scope and verification. Where its advice about comments or small helpers differs, follow this guide for code style.
